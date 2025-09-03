@@ -1,0 +1,4 @@
+# E-Mail-Konfiguration
+# Bitte ersetzen Sie diese Werte mit Ihren tatsächlichen Zugangsdaten
+EMAIL_ADDRESS=deine.email@gmail.com
+EMAIL_PASSWORD=dein_app_passwort

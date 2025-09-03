@@ -1,0 +1,57 @@
+Z:\yytt>python youtube_video_processor.py https://www.youtube.com/watch?v=qxGKLG1YQkQ
+Downloading video from: https://www.youtube.com/watch?v=qxGKLG1YQkQ
+[youtube] Extracting URL: https://www.youtube.com/watch?v=qxGKLG1YQkQ
+[youtube] qxGKLG1YQkQ: Downloading webpage
+[youtube] qxGKLG1YQkQ: Downloading tv client config
+[youtube] qxGKLG1YQkQ: Downloading player 79e70f61
+[youtube] qxGKLG1YQkQ: Downloading tv player API JSON
+[youtube] qxGKLG1YQkQ: Downloading ios player API JSON
+[youtube] qxGKLG1YQkQ: Downloading m3u8 information
+Detected video language: en
+[youtube] Extracting URL: https://www.youtube.com/watch?v=qxGKLG1YQkQ
+[youtube] qxGKLG1YQkQ: Downloading webpage
+[youtube] qxGKLG1YQkQ: Downloading tv client config
+[youtube] qxGKLG1YQkQ: Downloading player 79e70f61
+[youtube] qxGKLG1YQkQ: Downloading tv player API JSON
+[youtube] qxGKLG1YQkQ: Downloading ios player API JSON
+[youtube] qxGKLG1YQkQ: Downloading m3u8 information
+[info] qxGKLG1YQkQ: Downloading subtitles: en
+[info] qxGKLG1YQkQ: Downloading 1 format(s): 398+140-9
+[info] Writing video subtitles to: youtube_processing\qxGKLG1YQkQ.en.vtt
+
+
+ERROR: Did not get any data blocks
+
+[download] Destination: youtube_processing\qxGKLG1YQkQ.f398.mp4
+[download] 100% of   17.91MiB in 00:00:01 at 12.22MiB/s
+[download] Destination: youtube_processing\qxGKLG1YQkQ.f140-9.m4a
+[download] 100% of    8.19MiB in 00:00:00 at 8.28MiB/s
+[Merger] Merging formats into "youtube_processing\qxGKLG1YQkQ.mp4"
+Deleting original file youtube_processing\qxGKLG1YQkQ.f398.mp4 (pass -k to keep)
+Deleting original file youtube_processing\qxGKLG1YQkQ.f140-9.m4a (pass -k to keep)
+Video downloaded to: youtube_processing\qxGKLG1YQkQ.mp4
+No subtitle file found. Attempting to download en subtitles...
+[youtube] Extracting URL: https://www.youtube.com/watch?v=qxGKLG1YQkQ
+[youtube] qxGKLG1YQkQ: Downloading webpage
+[youtube] qxGKLG1YQkQ: Downloading tv client config
+[youtube] qxGKLG1YQkQ: Downloading player 79e70f61
+[youtube] qxGKLG1YQkQ: Downloading tv player API JSON
+[youtube] qxGKLG1YQkQ: Downloading ios player API JSON
+[youtube] qxGKLG1YQkQ: Downloading m3u8 information
+[info] qxGKLG1YQkQ: Downloading subtitles: en
+[info] qxGKLG1YQkQ: Downloading 1 format(s): 399+251-9
+[info] Writing video subtitles to: SideKick & DeepWiki + CC,Cline,Roo： This Simple Tool Fixes ALL My Context Issues! [qxGKLG1YQkQ].en.vtt
+
+
+ERROR: Did not get any data blocks
+ERROR: Unable to download video subtitles for 'en': ERROR: Did not get any data blocks
+Could not download subtitles: ERROR: Unable to download video subtitles for 'en': ERROR: Did not get any data blocks
+No subtitle file available.
+No word-level timestamps found in subtitles, using traditional approach
+Found 0 subtitle segments
+No subtitles found, processing entire video as one segment
+Loading Whisper model...
+Transcribing segment: segment_000.mp4
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\whisper\transcribe.py:124: UserWarning: Performing inference on CPU when CUDA is available
+  warnings.warn("Performing inference on CPU when CUDA is available")
+  0%|                                                                                    | 0/53039 [00:05<?, ?frames/s]
